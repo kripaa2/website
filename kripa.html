@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cnt{
+    background-color: aqua;
+    padding :20px;
+        }
+   h1{
+    text-align: center;
+    
+   }
+   h3{
+    text-align: center;
+    font-style: italic;
+   }
+   table{
+    border-collapse: collapse;
+    width: 100%;
+   }
+   table,th,td{
+    border:1px solid black;
+   }
+    </style>
+</head>
+<body>
+
+    
+    <div class="cnt">
+<h1>Welcome to my website</h1>
+<h3>Advanced HTML,CSS & JS Example</h3>
+
+    </div>
+
+    <p>Click me to change my color! This is a more challenging HTML page for students . Famous quote: "Learning never exhauusts the mid." Code example: console.log("Hello world!")
+       
+    </p>
+    <p2> The best way to predict the futue is to create it- Abraham Lincon</p2>
+    <img src="./hffgh" alt="dummy image"/>
+<h2>Student data table</h2>
+<table>
+    <tr>
+        <th> name</th>
+        <th> age</th>
+        <th> course</th>
+    </tr>
+    <tr>
+        <td> John Doe</td>
+        <td> 20</td>
+        <td> computer science</td>
+    </tr>
+    <tr>
+        <td> Jane smith</td>
+        <td> 22</td>
+        <td> information technology</td>
+    </tr>
+    <tr>
+        <td> Sam Willson</td>
+        <td> 19</td>
+        <td> Data analyst</td>
+    </tr>
+</table>
+<h2> Top skills</h2>
+<ul>
+    <li>HTML
+        <ul type="data">
+            <li>tags</li>
+            <li>attributes</li>
+            <li>forms</li>
+        </ul>
+    </li>
+</ul>
+<ul>
+    <li>CSS
+        <ul type="data">
+            <li>selectors</li>
+            <li>box model</li>
+            <li>positioning</li>
+        </ul>
+    </li>
+</ul>
+<ul>
+    <li>JavaScript
+        <ul type="data">
+            <li>DOM</li>
+            <li>Events</li>
+            <li>function</li>
+        </ul>
+    </li>
+</ul>
+<input type="text" id="in" placeholder="Enter new skill">
+    <button type="submit"> add skills</button>
+    <p id="data"></p>
+    <script>
+        const input= document.getElementById("in");
+        const btn= document.getElementsByTagName("button");
+        const para= document.getElementById("data");
+
+       btn[0].addEventListener("click",()=>{
+            console.log(input.value);
+            para.textContent=input.value
+        })
+
+
+    </script>
+    <h2>Contact form</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">email:</label>
+        <input type="email" id="email" name="email" required>
+        <input type="submit" value="submit">
+    </form>
+
+    <h2>Fun Zone</h2>
+   <button oneclick="changeColor()">change background color</button>
+</body>
+</html>
